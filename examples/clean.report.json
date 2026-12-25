@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "ok": true,
+  "summary": {
+    "components": 2,
+    "changed_pixels": 4,
+    "small_pixels": 1,
+    "small_fraction": 0.25
+  },
+  "details": {
+    "components": [
+      {
+        "id": 1,
+        "pixels": 3,
+        "bbox": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "touches_edge": true
+      },
+      {
+        "id": 2,
+        "pixels": 1,
+        "bbox": [
+          2,
+          3,
+          3,
+          4
+        ],
+        "touches_edge": true
+      }
+    ],
+    "labels": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        null
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ]
+    ]
+  }
+}

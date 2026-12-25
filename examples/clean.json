@@ -1,0 +1,25 @@
+{
+  "mask": [
+    [
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      null
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "connectivity": 4,
+  "min_pixels": 2,
+  "max_small_fraction": 0.3
+}
