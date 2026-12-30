@@ -1,40 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" xml:lang="zh-CN">
-<title>ChangeIslandLens · 对角相邻改变连通关系。</title>
-<rect x="0" y="0" width="960" height="344" fill="#0a1426" rx="18" stroke="none"/>
-<text x="32" y="43" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="23" font-weight="650" fill="#eff6ff" text-anchor="start">对角相邻改变连通关系。</text>
-<text x="33" y="76" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="400" fill="#b7c8df" text-anchor="start">用两份输入文件对照同一组报告字段。</text>
-<rect x="30" y="99" width="440" height="218" fill="#132239" rx="14" stroke="#304363"/>
-<circle cx="54" cy="128" r="5" fill="#6de6c4"/>
-<text x="72" y="134" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="650" fill="#6de6c4" text-anchor="start">通过</text>
-<text x="448" y="134" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="end">clean.json</text>
-<rect x="49" y="149" width="400" height="1" fill="#304363" rx="0" stroke="none"/>
-<text x="51" y="181" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="start">max_small_fraction</text>
-<text x="449" y="181" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="18" font-weight="650" fill="#eff6ff" text-anchor="end">0.3</text>
-<rect x="52" y="191" width="396" height="4" fill="#304363" rx="2" stroke="none"/>
-<rect x="52" y="191" width="396.0" height="4" fill="#6de6c4" rx="2" stroke="none"/>
-<text x="51" y="230" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="start">components</text>
-<text x="449" y="230" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="18" font-weight="650" fill="#eff6ff" text-anchor="end">2</text>
-<rect x="52" y="240" width="396" height="4" fill="#304363" rx="2" stroke="none"/>
-<rect x="52" y="240" width="396.0" height="4" fill="#6de6c4" rx="2" stroke="none"/>
-<text x="51" y="279" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="start">changed_pixels</text>
-<text x="449" y="279" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="18" font-weight="650" fill="#eff6ff" text-anchor="end">4</text>
-<rect x="52" y="289" width="396" height="4" fill="#304363" rx="2" stroke="none"/>
-<rect x="52" y="289" width="396.0" height="4" fill="#6de6c4" rx="2" stroke="none"/>
-<rect x="491" y="99" width="440" height="218" fill="#132239" rx="14" stroke="#304363"/>
-<circle cx="515" cy="128" r="5" fill="#ffbd7d"/>
-<text x="533" y="134" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="17" font-weight="650" fill="#ffbd7d" text-anchor="start">需复核</text>
-<text x="909" y="134" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="end">flagged.json</text>
-<rect x="510" y="149" width="400" height="1" fill="#304363" rx="0" stroke="none"/>
-<text x="512" y="181" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="start">max_small_fraction</text>
-<text x="910" y="181" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="18" font-weight="650" fill="#eff6ff" text-anchor="end">0.1</text>
-<rect x="513" y="191" width="396" height="4" fill="#304363" rx="2" stroke="none"/>
-<rect x="513" y="191" width="132.0" height="4" fill="#ffbd7d" rx="2" stroke="none"/>
-<text x="512" y="230" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="start">components</text>
-<text x="910" y="230" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="18" font-weight="650" fill="#eff6ff" text-anchor="end">2</text>
-<rect x="513" y="240" width="396" height="4" fill="#304363" rx="2" stroke="none"/>
-<rect x="513" y="240" width="396.0" height="4" fill="#ffbd7d" rx="2" stroke="none"/>
-<text x="512" y="279" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="start">changed_pixels</text>
-<text x="910" y="279" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="18" font-weight="650" fill="#eff6ff" text-anchor="end">4</text>
-<rect x="513" y="289" width="396" height="4" fill="#304363" rx="2" stroke="none"/>
-<rect x="513" y="289" width="396.0" height="4" fill="#ffbd7d" rx="2" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="352" viewBox="0 0 960 352" role="img" aria-labelledby="title desc" font-family="Arial,'Helvetica Neue','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title id="title">右下像元有三条不确定边</title>
+<desc id="desc">左侧是已知背景，上方没有数据，右边和下边位于图外。只有一条边能确认变化到此为止。</desc>
+<rect x="0" y="0" width="960" height="352" rx="0" fill="#f2f3e6"/>
+<g transform="translate(48 58) rotate(0) scale(1)">
+<defs><pattern id="nodata" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" fill="none" stroke="#2c6649" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.5"/>
+</pattern></defs>
+<rect x="0" y="0" width="74" height="74" rx="2" fill="#b6e283"/>
+<rect x="77" y="0" width="74" height="74" rx="2" fill="#b6e283"/>
+<rect x="154" y="0" width="74" height="74" rx="2" fill="#c9dbcc"/>
+<rect x="231" y="0" width="74" height="74" rx="2" fill="#c9dbcc"/>
+<rect x="0" y="77" width="74" height="74" rx="2" fill="#c9dbcc"/>
+<rect x="77" y="77" width="74" height="74" rx="2" fill="#b6e283"/>
+<rect x="154" y="77" width="74" height="74" rx="2" fill="#c9dbcc"/>
+<rect x="231" y="77" width="74" height="74" rx="2" fill="url(#nodata)"/>
+<rect x="0" y="154" width="74" height="74" rx="2" fill="#c9dbcc"/>
+<rect x="77" y="154" width="74" height="74" rx="2" fill="#c9dbcc"/>
+<rect x="154" y="154" width="74" height="74" rx="2" fill="#c9dbcc"/>
+<rect x="231" y="154" width="74" height="74" rx="2" fill="#fdbb6c"/>
+</g>
+<path d="M279 212H353V286H279" fill="none" stroke="#142c2d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<path d="M365 240L472 201" fill="none" stroke="#2c6649" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" stroke-dasharray="4 5"/>
+<rect x="488" y="112" width="132" height="132" rx="0" fill="#fdbb6c" opacity="0.7"/>
+<path d="M488 112L488 244" fill="none" stroke="#2c6649" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M488 112L620 112" fill="none" stroke="#142c2d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M620 112V244H488" fill="none" stroke="#ab5921" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="554" y="188" font-size="29" fill="#142c2d" font-weight="700" text-anchor="middle" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">3 / 4</text>
+<text x="47" y="326" font-size="17" fill="#2c6649" font-weight="700" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">4 个变化像元</text>
+<text x="478" y="52" font-size="29" fill="#142c2d" font-weight="700">斑块 2</text>
+<path d="M659 130L693 130" fill="none" stroke="#2c6649" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="708" y="136" font-size="17" fill="#142c2d" font-weight="600">背景</text>
+<text x="907" y="136" font-size="19" fill="#142c2d" font-weight="700" text-anchor="end" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">1</text>
+<path d="M659 180L693 180" fill="none" stroke="#142c2d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="708" y="186" font-size="17" fill="#142c2d" font-weight="600">无数据</text>
+<text x="907" y="186" font-size="19" fill="#142c2d" font-weight="700" text-anchor="end" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">1</text>
+<path d="M659 230L693 230" fill="none" stroke="#ab5921" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="708" y="236" font-size="17" fill="#142c2d" font-weight="600">图外</text>
+<text x="907" y="236" font-size="19" fill="#142c2d" font-weight="700" text-anchor="end" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">2</text>
+<text style="white-space:pre" x="479" y="315" font-size="20" fill="#2c6649" font-weight="700" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">不确定边占比   75%  &gt;  50%</text>
 </svg>

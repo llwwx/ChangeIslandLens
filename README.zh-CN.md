@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="assets/banner.zh-CN.svg" alt="ChangeIslandLens · 变化掩膜四/八邻域连通域、面积（像元单位）及边缘诊断" width="100%">
+<img src="assets/banner.zh-CN.svg" alt="ChangeIslandLens · 右下像元有三条不确定边" width="100%">
 
-**变化掩膜四/八邻域连通域、面积（像元单位）及边缘诊断**
-
-<img src="assets/badges.zh-CN.svg" alt="Python 3.11+，零运行依赖，版本 0.1.0，Ruff 0.17.8，0BSD" height="22">
+**定位细碎变化斑块，逐边区分已知背景、无数据和栅格外部。**
 
 [English](README.md) · **简体中文** · [持续集成](https://github.com/llwwx/ChangeIslandLens/actions/workflows/ci.yml)
 
 [快速开始](#快速开始) · [集成示例](#集成示例) · [输入与输出](#输入与输出) · [命令行参考](#命令行参考) · [开发验证](#开发验证)
 
 </div>
+
+小斑块可能只是大片变化露出的一角。根据面积筛除之前，先看清**斑块四周实际接触了什么**。
 
 ## 一分钟上手 · 变化斑块的边界真的完整吗
 
@@ -30,13 +30,17 @@ python changeislandlens.py examples/open_boundary.json --json
 
 逐斑块统计邻接背景、无数据区和图外的外露边数。后两者之和除以全部外露边数得到不确定周长占比，超过可选的 [0,1] 门槛即复核。连通性控制像元归属，即便采用八邻域，对角接触也不增加周长。这里按网格边数计量，不换算物理长度。
 
+<img src="assets/demo.zh-CN.svg" alt="open_boundary.json 的终端结果及退出码 1" width="100%">
+
 ## 为什么用 ChangeIslandLens
 
 - 对角相邻改变连通关系。
 - 微小孤岛过多。
 - 未知像元被当成背景。
 
-<img src="assets/concept.zh-CN.svg" alt="通过与复核样例的字段对照 · max_small_fraction" width="100%">
+<img src="assets/concept.zh-CN.svg" alt="右下像元有三条不确定边" width="100%">
+
+左侧是已知背景，上方没有数据，右边和下边位于图外。只有一条边能确认变化到此为止。
 
 ## 快速开始
 
@@ -53,8 +57,6 @@ changeislandlens examples/clean.json --json
 ```bash
 changeislandlens examples/flagged.json
 ```
-
-<img src="assets/demo.zh-CN.svg" alt="ChangeIslandLens 两组示例的终端输出及退出码 0 和 1" width="100%">
 
 ## 工作原理
 
@@ -142,6 +144,8 @@ changeislandlens [-h] [--version] [--json] input
 面积按像元计，换算成地面面积还需空间元数据。检查不会修改掩膜，也无法判定检测到的变化是否真实发生。
 
 ## 开发验证
+
+<img src="assets/badges.zh-CN.svg" alt="Python 3.11+，零运行依赖，版本 0.1.0，Ruff 0.17.8，0BSD" height="22">
 
 仓库的[工作流](.github/workflows/ci.yml)覆盖 Linux、Windows、macOS 和 Python 3.11、3.12。可在干净的环境中从仓库根目录用 Bash 复核。
 

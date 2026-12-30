@@ -1,32 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" xml:lang="zh-CN">
-<title>ChangeIslandLens 命令行输出</title>
-<rect x="0" y="0" width="960" height="364" fill="#0a1426" rx="18" stroke="none"/>
-<text x="29" y="40" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="22" font-weight="650" fill="#eff6ff" text-anchor="start">ChangeIslandLens</text>
-<text x="928" y="39" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="500" fill="#b7c8df" text-anchor="end">命令行  /  样例实测</text>
-<g xml:space="preserve">
-<rect x="22" y="61" width="451" height="279" fill="#101e32" rx="13" stroke="#304363"/>
-<circle cx="42" cy="85" r="5" fill="#6de6c4"/>
-<text x="57" y="91" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="650" fill="#6de6c4" text-anchor="start">检查通过</text>
-<text x="449" y="91" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="15" font-weight="500" fill="#b7c8df" text-anchor="end">退出码 0</text>
-<rect x="22" y="107" width="451" height="1" fill="#304363" rx="0" stroke="none"/>
-<text x="37" y="136" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="550" fill="#ff9cae" text-anchor="start">$ changeislandlens examples/clean.json</text>
-<text x="37" y="161" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="500" fill="#6de6c4" text-anchor="start">ChangeIslandLens  |  PASS</text>
-<text x="37" y="185" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="500" fill="#eff6ff" text-anchor="start">  components                 2</text>
-<text x="37" y="209" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="500" fill="#eff6ff" text-anchor="start">  changed_pixels             4</text>
-<text x="37" y="233" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="500" fill="#eff6ff" text-anchor="start">  small_pixels               1</text>
-<text x="37" y="257" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="500" fill="#eff6ff" text-anchor="start">  small_fraction             0.25</text>
-<text x="37" y="281" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="500" fill="#b7c8df" text-anchor="start">  use --json for diagnostic details</text>
-<rect x="487" y="61" width="451" height="279" fill="#101e32" rx="13" stroke="#304363"/>
-<circle cx="507" cy="85" r="5" fill="#ffbd7d"/>
-<text x="522" y="91" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="16" font-weight="650" fill="#ffbd7d" text-anchor="start">需要复核</text>
-<text x="914" y="91" font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" font-size="15" font-weight="500" fill="#b7c8df" text-anchor="end">退出码 1</text>
-<rect x="487" y="107" width="451" height="1" fill="#304363" rx="0" stroke="none"/>
-<text x="502" y="136" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="550" fill="#ff9cae" text-anchor="start">$ changeislandlens examples/flagged.json</text>
-<text x="502" y="161" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="500" fill="#ffbd7d" text-anchor="start">ChangeIslandLens  |  REVIEW</text>
-<text x="502" y="185" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="500" fill="#eff6ff" text-anchor="start">  components                 2</text>
-<text x="502" y="209" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="500" fill="#eff6ff" text-anchor="start">  changed_pixels             4</text>
-<text x="502" y="233" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="500" fill="#eff6ff" text-anchor="start">  small_pixels               1</text>
-<text x="502" y="257" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="500" fill="#eff6ff" text-anchor="start">  small_fraction             0.25</text>
-<text x="502" y="281" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="15" font-weight="500" fill="#b7c8df" text-anchor="start">  use --json for diagnostic details</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" aria-labelledby="title desc" font-family="Arial,'Helvetica Neue','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<title id="title">ChangeIslandLens · open_boundary.json</title>
+<desc id="desc">ChangeIslandLens  |  REVIEW
+  components                 2
+  changed_pixels             4
+  small_pixels               1
+  small_fraction             0.25
+  uncertain_components       1
+  use --json for diagnostic details
+</desc>
+<rect x="0" y="0" width="960" height="364" rx="0" fill="#142c2d"/>
+<rect x="545" y="0" width="415" height="364" rx="0" fill="#f2f3e6"/>
+<rect x="0" y="0" width="960" height="64" rx="0" fill="#89b6ad" opacity="0.15"/>
+<rect x="545" y="0" width="415" height="64" rx="0" fill="#142c2d"/>
+<text x="34" y="41" font-size="20" fill="#f7f7e6" font-weight="500" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">$ python changeislandlens.py examples/open_boundary.json</text>
+<text x="925" y="41" font-size="17" fill="#fdbb6c" font-weight="700" text-anchor="end" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace" letter-spacing="1.3">EXIT 1</text>
+<g xml:space="preserve" style="white-space:pre">
+<text style="white-space:pre" x="32" y="112" font-size="18" fill="#fdbb6c" font-weight="700" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">ChangeIslandLens  |  REVIEW</text>
+<text style="white-space:pre" x="32" y="145" font-size="18" fill="#f7f7e6" font-weight="500" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">  components                 2</text>
+<text style="white-space:pre" x="32" y="178" font-size="18" fill="#f7f7e6" font-weight="500" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">  changed_pixels             4</text>
+<text style="white-space:pre" x="32" y="211" font-size="18" fill="#f7f7e6" font-weight="500" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">  small_pixels               1</text>
+<text style="white-space:pre" x="32" y="244" font-size="18" fill="#f7f7e6" font-weight="500" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">  small_fraction             0.25</text>
+<text style="white-space:pre" x="32" y="277" font-size="18" fill="#f7f7e6" font-weight="500" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">  uncertain_components       1</text>
+<text style="white-space:pre" x="32" y="310" font-size="18" fill="#f7f7e6" font-weight="500" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">  use --json for diagnostic details</text>
+</g>
+<g transform="translate(581 92) rotate(0) scale(1)">
+<text x="0" y="22" font-size="15" fill="#2c6649" font-weight="700" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace" letter-spacing="0.9">不确定周长占比</text>
+<text x="0" y="76" font-size="17" fill="#142c2d" font-weight="700" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">#1</text>
+<rect x="41" y="59" width="196" height="22" rx="2" fill="#89b6ad" opacity="0.33"/>
+<rect x="41" y="59" width="73.5" height="22" rx="2" fill="#2c6649"/>
+<text x="332" y="77" font-size="18" fill="#142c2d" font-weight="600" text-anchor="end" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">37.5%</text>
+<text x="0" y="153" font-size="17" fill="#142c2d" font-weight="700" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">#2</text>
+<rect x="41" y="136" width="196" height="22" rx="2" fill="#89b6ad" opacity="0.33"/>
+<rect x="41" y="136" width="147" height="22" rx="2" fill="#fdbb6c"/>
+<text x="332" y="154" font-size="18" fill="#142c2d" font-weight="600" text-anchor="end" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">75%</text>
+<path d="M139 46L139 173" fill="none" stroke="#142c2d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="139" y="204" font-size="16" fill="#142c2d" font-weight="600" text-anchor="middle" font-family="Consolas,Menlo,'Liberation Mono','Microsoft YaHei',monospace">50%</text>
 </g>
 </svg>

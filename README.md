@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="ChangeIslandLens · Measure small isolated changes, spatial extent and raster-edge contacts." width="100%">
+<img src="assets/banner.svg" alt="ChangeIslandLens · Three uncertain edges surround the lower-right pixel" width="100%">
 
-**Measure small isolated changes, spatial extent and raster-edge contacts.**
-
-<img src="assets/badges.svg" alt="Python 3.11+, no dependencies, v0.1.0, Ruff 0.17.8, 0BSD" height="22">
+**Find small change regions and distinguish known background from missing pixels and raster boundaries.**
 
 **English** · [简体中文](README.zh-CN.md) · [Actions](https://github.com/llwwx/ChangeIslandLens/actions/workflows/ci.yml)
 
 [Quick start](#quick-start) · [Integration](#integration) · [Input and output](#input-and-output) · [CLI reference](#cli-reference) · [Development](#development)
 
 </div>
+
+One noisy pixel can also be the visible tip of a larger change. Inspect **what borders the patch** before discarding it by size.
 
 ## One minute · Is that change island actually bounded?
 
@@ -30,13 +30,17 @@ python changeislandlens.py examples/open_boundary.json --json
 
 For each component, count exposed pixel sides along background, nodata and the outside of the raster. The last two divided by all exposed sides give the uncertain fraction. A value above the optional [0,1] cap triggers review. Connectivity controls membership. Even with 8 neighbors, a shared corner contributes zero perimeter. Counts are grid sides, with no physical length correction.
 
+<img src="assets/demo.svg" alt="open_boundary.json · ChangeIslandLens terminal output and exit 1" width="100%">
+
 ## Why ChangeIslandLens?
 
 - Diagonal contact changes connectivity.
 - Tiny islands dominate the mask.
 - Unknown cells are mistaken for background.
 
-<img src="assets/concept.svg" alt="Compare clean and flagged examples · max_small_fraction" width="100%">
+<img src="assets/concept.svg" alt="Three uncertain edges surround the lower-right pixel" width="100%">
+
+The left neighbor is known background. The top neighbor is missing. The right and bottom edges lie outside the raster. Only one side confirms a boundary.
 
 ## Quick start
 
@@ -53,8 +57,6 @@ The next command intentionally exits with code 1. Inspect the report to see why 
 ```bash
 changeislandlens examples/flagged.json
 ```
-
-<img src="assets/demo.svg" alt="ChangeIslandLens terminal output for both fixtures, exit codes 0 and 1" width="100%">
 
 ## How it works
 
@@ -142,6 +144,8 @@ Use `--json` for structured output, `--version` for the installed version and `-
 Counts are in pixels. Converting them to ground area requires spatial metadata. The audit leaves the mask unchanged and cannot establish whether a detected change is real.
 
 ## Development
+
+<img src="assets/badges.svg" alt="Python 3.11+, no dependencies, v0.1.0, Ruff 0.17.8, 0BSD" height="22">
 
 The [workflow](.github/workflows/ci.yml) checks Python 3.11 and 3.12 on Linux, Windows and macOS. In a fresh environment, run these commands from the repository root in Bash.
 
