@@ -58,7 +58,7 @@ changeislandlens examples/flagged.json
 
 ## 工作原理
 
-mask 为矩形网格，1 表示变化，0 表示背景，null 表示未知。connectivity 取 4 或 8，min_pixels 至少为 1。计算小连通域内的变化像元占比，与 [0,1] 的 max_small_fraction 比较。
+逐个标记变化像元连通域，报告大小、是否接触图像边界和外接框 `[top, left, bottom, right]`，不含下界行和右界列。像元数小于 `min_pixels` 的连通域内变化像元数除以全部变化像元数，得到小区域占比。没有变化像元时占比为零。
 
 ## 集成示例
 
@@ -101,7 +101,7 @@ changeislandlens examples/clean.json --json > report.json
 
 ## 输入与输出
 
-输入为 UTF-8 JSON 对象。各字段的约束见上方工作原理。
+`mask` 为非空矩形网格，最多 1,000,000 个像元。整数 `1` 表示变化、`0` 表示背景，`null` 表示未知。`connectivity` 取 4 或 8，`min_pixels` 为 1 至 10⁹ 的整数，`max_small_fraction` 位于 [0, 1]。
 
 下表列出 [clean.json](examples/clean.json) 和 [flagged.json](examples/flagged.json) 的字段。括号内为集合大小，横线表示该样例未提供此字段。
 
@@ -139,7 +139,7 @@ changeislandlens [-h] [--version] [--json] input
 
 ## 适用范围与限制
 
-面积单位为像元。
+面积按像元计，换算成地面面积还需空间元数据。检查不会修改掩膜，也无法判定检测到的变化是否真实发生。
 
 ## 开发验证
 

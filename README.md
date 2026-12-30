@@ -58,7 +58,7 @@ changeislandlens examples/flagged.json
 
 ## How it works
 
-Read binary change mask with optional null nodata cells; label 4/8-connected components; report area, bounding box and border contact for each island.
+Label each connected island of changed pixels and report its size, contact with the grid edge and bounding box `[top, left, bottom, right]` with exclusive bottom and right bounds. Divide the number of changed pixels in islands smaller than `min_pixels` by all changed pixels. The fraction is zero if no pixels changed.
 
 ## Integration
 
@@ -101,7 +101,7 @@ changeislandlens examples/clean.json --json > report.json
 
 ## Input and output
 
-mask rectangular nested arrays of 0,1,null; connectivity 4 or 8; min_pixels >=1; max_small_fraction 0..1.
+Use a nonempty rectangular `mask` of at most 1,000,000 cells. Integers `1` and `0` mean change and background, and `null` means unknown. Choose `connectivity` of 4 or 8, integer `min_pixels` from 1 to 10⁹ and `max_small_fraction` in [0, 1].
 
 The table describes [clean.json](examples/clean.json) and [flagged.json](examples/flagged.json). Counts in parentheses give collection sizes. A dash marks an omitted field.
 
@@ -139,7 +139,7 @@ Use `--json` for structured output, `--version` for the installed version and `-
 
 ## Scope and limits
 
-Pixel units only, no geographic area. Label 0 means background; null means unknown. No mask modification or truth claims.
+Counts are in pixels. Converting them to ground area requires spatial metadata. The audit leaves the mask unchanged and cannot establish whether a detected change is real.
 
 ## Development
 
