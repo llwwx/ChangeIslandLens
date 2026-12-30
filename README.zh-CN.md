@@ -12,6 +12,24 @@
 
 </div>
 
+## 一分钟上手 · 变化斑块的边界真的完整吗
+
+一个孤立的变化像元有两边临近图外，一边临近无数据区。小斑块像元占比通过了检查，但四条边中有三条无法确认。设置 `max_uncertain_edge_fraction: 0.5` 即可发现。
+
+在仓库根目录使用 Python 3.11+，无需安装。
+
+```bash
+python changeislandlens.py examples/open_boundary.json --json
+```
+
+[完整输入](examples/open_boundary.json) · [完整报告](examples/open_boundary.report.json) · 退出码 `1` · `details.components[1].edges`
+
+```json
+{"background": 1, "nodata": 1, "outside": 2}
+```
+
+逐斑块统计邻接背景、无数据区和图外的外露边数。后两者之和除以全部外露边数得到不确定周长占比，超过可选的 [0,1] 门槛即复核。连通性控制像元归属，即便采用八邻域，对角接触也不增加周长。这里按网格边数计量，不换算物理长度。
+
 ## 为什么用 ChangeIslandLens
 
 - 对角相邻改变连通关系。

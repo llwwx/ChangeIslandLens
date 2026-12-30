@@ -1,4 +1,4 @@
-"""Local-first project analysis and CLI."""
+"""Measure small isolated changes, spatial extent and raster-edge contacts."""
 
 from __future__ import annotations
 
@@ -49,6 +49,36 @@ def _constant(value):
 
 PROJECT = "ChangeIslandLens"
 TAGLINE = "Measure small isolated changes, spatial extent and raster-edge contacts."
+
+
+def _edge_contacts(mask, labels, parts, limit):
+    """Count exposed pixel sides. A corner contact contributes zero length."""
+    cap = num(limit)
+    if not 0 <= cap <= 1:
+        raise ValueError("max_uncertain_edge_fraction must be in [0,1]")
+    h, w = len(mask), len(mask[0])
+    for part in parts:
+        part["edges"] = {"background": 0, "nodata": 0, "outside": 0}
+    for y, row in enumerate(labels):
+        for x, label in enumerate(row):
+            if not label:
+                continue
+            sides = parts[label - 1]["edges"]
+            for yy, xx in ((y - 1, x), (y + 1, x), (y, x - 1), (y, x + 1)):
+                if not (0 <= yy < h and 0 <= xx < w):
+                    sides["outside"] += 1
+                elif mask[yy][xx] is None:
+                    sides["nodata"] += 1
+                elif mask[yy][xx] == 0:
+                    sides["background"] += 1
+    flagged = 0
+    for part in parts:
+        sides = part["edges"]
+        fraction = (sides["nodata"] + sides["outside"]) / sum(sides.values())
+        part["uncertain_edge_fraction"] = fraction
+        if fraction > cap:
+            flagged += 1
+    return flagged
 
 
 def analyze(data, base_dir):
@@ -112,7 +142,7 @@ def analyze(data, base_dir):
     total = sum(r["pixels"] for r in parts)
     small = sum(r["pixels"] for r in parts if r["pixels"] < minimum)
     frac = small / total if total else 0
-    return report(
+    result = report(
         frac <= cap,
         {
             "components": len(parts),
@@ -122,6 +152,12 @@ def analyze(data, base_dir):
         },
         {"components": parts, "labels": labels},
     )
+
+    if "max_uncertain_edge_fraction" in data:
+        count = _edge_contacts(a, labels, parts, data["max_uncertain_edge_fraction"])
+        result["summary"]["uncertain_components"] = count
+        result["ok"] = result["ok"] and count == 0
+    return result
 
 
 def main(argv=None):
@@ -140,7 +176,7 @@ def main(argv=None):
             raise ValueError("input must be JSON object")
         result = analyze(data, ns.input.parent)
         rendered = json.dumps(result, ensure_ascii=True, allow_nan=False, indent=2)
-    except (ValueError, KeyError, TypeError, OverflowError, OSError) as exc:
+    except (ValueError, KeyError, TypeError, OverflowError, OSError, RecursionError) as exc:
         print(f"input error: {exc}", file=sys.stderr)
         return 2
     if ns.json:

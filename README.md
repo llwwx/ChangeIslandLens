@@ -12,6 +12,24 @@
 
 </div>
 
+## One minute · Is that change island actually bounded?
+
+One isolated pixel touches two raster edges and one nodata cell. Its size passes the small-pixel budget, yet three of its four sides are uncertain. Try `max_uncertain_edge_fraction: 0.5`.
+
+Run from the checkout with Python 3.11+. No install needed.
+
+```bash
+python changeislandlens.py examples/open_boundary.json --json
+```
+
+[Input](examples/open_boundary.json) · [Full report](examples/open_boundary.report.json) · Exit `1` · `details.components[1].edges`
+
+```json
+{"background": 1, "nodata": 1, "outside": 2}
+```
+
+For each component, count exposed pixel sides along background, nodata and the outside of the raster. The last two divided by all exposed sides give the uncertain fraction. A value above the optional [0,1] cap triggers review. Connectivity controls membership. Even with 8 neighbors, a shared corner contributes zero perimeter. Counts are grid sides, with no physical length correction.
+
 ## Why ChangeIslandLens?
 
 - Diagonal contact changes connectivity.
